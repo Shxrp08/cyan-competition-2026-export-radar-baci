@@ -75,3 +75,43 @@ Due to GitHub file size limits, raw trade files (**57,245,745 integrated transac
 │  • 743,420 Pair Forecasts │     │  • Log-Linear Gravity Regression │     │  • Active Market Expansion   │
 │  • 37,778 ID Market Recs  │     │  • Opportunity Gap Score (0–100) │     │  • 2024 Hit@10: 32.13%       │
 └───────────────────────────┘     └──────────────────────────────────┘     └──────────────────────────────┘
+---
+
+## 🛠️ Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-181717?style=for-the-badge&logo=xgboost&logoColor=00BFFF" />
+  <img src="https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge&logo=leaflet&logoColor=white" />
+  <img src="https://img.shields.io/badge/SHAP-FF0051?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+</p>
+
+---
+
+## 📁 Repository Structure
+
+```text
+cyan-competition-2026-export-radar-baci/
+├── notebooks/
+│   └── final-export-radar2.ipynb   # Complete research report, audit, modeling, SHAP & market ranking
+├── README.md                       # Project documentation & benchmark summary
+└── LICENSE                         # Repository license
+---
+
+## 👥 Research Team — *Tim Masukan Nama*
+
+| Member | Student ID (NIM) | Affiliation |
+| :--- | :---: | :--- |
+| **Ilham Kholid** | `101032430033` | Telkom University |
+| **Hafizh Riziq Hirawan** | `101032400166` | Telkom University |
+| **Alya Febriana Cipta** | `101032400209` | Telkom University |
+
+---
+
+<div align="center">
+  <sub>Developed for <b>CYAN Academic Competition 2026 — Machine Learning Solution Challenge</b> · EDM Lab, Telkom University</sub>
+</div>
