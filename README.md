@@ -75,6 +75,7 @@ Due to GitHub file size limits, raw trade files (**57,245,745 integrated transac
 │  • 743,420 Pair Forecasts │     │  • Log-Linear Gravity Regression │     │  • Active Market Expansion   │
 │  • 37,778 ID Market Recs  │     │  • Opportunity Gap Score (0–100) │     │  • 2024 Hit@10: 32.13%       │
 └───────────────────────────┘     └──────────────────────────────────┘     └──────────────────────────────┘
+```
 ---
 
 ## 🛠️ Tech Stack
