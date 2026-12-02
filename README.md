@@ -101,6 +101,7 @@ cyan-competition-2026-export-radar-baci/
 │   └── final-export-radar2.ipynb   # Complete research report, audit, modeling, SHAP & market ranking
 ├── README.md                       # Project documentation & benchmark summary
 └── LICENSE                         # Repository license
+```
 ---
 
 ## 👥 Research Team — *Tim Masukan Nama*
