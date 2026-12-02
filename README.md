@@ -108,7 +108,7 @@ cyan-competition-2026-export-radar-baci/
 
 | Member | Student ID (NIM) | Affiliation |
 | :--- | :---: | :--- |
-| **Ilham Kholid** | `101032430033` | Telkom University |
+| **Ilham Kholid (Leader)** | `101032430033` | Telkom University |
 | **Hafizh Riziq Hirawan** | `101032400166` | Telkom University |
 | **Alya Febriana Cipta** | `101032400209` | Telkom University |
 
