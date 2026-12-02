@@ -2,7 +2,7 @@
 
   <img src="https://img.shields.io/badge/CYAN%20ACADEMIC%20COMPETITION%202026-MACHINE%20LEARNING%20SOLUTION%20CHALLENGE-ea580c?style=for-the-badge&labelColor=0f172a" alt="CYAN Competition 2026" />
   <br/>
-  <img src="https://img.shields.io/badge/EDM%20LAB-TELKOM%20UNIVERSITY-1e3a8a?style=for-the-badge&labelColor=0f172a" alt="EDM Lab Telkom University" />
+  <img src="https://img.shields.io/badge/TELKOM%20UNIVERSITY-1e3a8a?style=for-the-badge&labelColor=0f172a" alt="Telkom University" />
   <img src="https://img.shields.io/badge/DATASET-CEPII%20BACI%20HS17%20(2020--2024)-0284c7?style=for-the-badge&labelColor=0f172a" alt="CEPII BACI" />
   <img src="https://img.shields.io/badge/2024%20TEST%20R%C2%B2%20(USD)-97.13%25-16a34a?style=for-the-badge&labelColor=0f172a" alt="R2 USD Score" />
 
